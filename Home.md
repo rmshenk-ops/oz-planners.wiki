@@ -467,6 +467,35 @@
     font-size: 0.75rem;
   }
 
+  /* ── FOOTER ── */
+  .site-footer {
+    background: var(--navy);
+    color: var(--muted);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+  .site-footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 28px 0;
+  }
+
+  /* ── SUBHEADING ── */
+  .subheading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 14px;
+    margin-top: 28px;
+  }
+  .subheading:first-of-type { margin-top: 0; }
+
   /* ── BIO SECTION ── */
   .bio-card {
     background: var(--white);
@@ -535,8 +564,8 @@
     margin-bottom: 20px;
   }
   @media (max-width: 520px) {
-  .bio-grid { grid-template-columns: 1fr; }
-  .bio-header { flex-direction: column; align-items: center; text-align: center; }
+    .bio-grid { grid-template-columns: 1fr; }
+    .bio-header { flex-direction: column; align-items: center; text-align: center; }
   }
   .bio-stat {
     background: var(--silver);
@@ -620,36 +649,6 @@
     color: var(--slate);
     line-height: 1.65;
   }
-
-  /* ── FOOTER ── */
-  .site-footer {
-    background: var(--navy);
-    color: var(--muted);
-    text-align: center;
-    padding: 24px 20px;
-    font-size: 0.8rem;
-    line-height: 1.7;
-  }
-  .site-footer a { color: var(--gold); text-decoration: none; }
-
-  /* ── DIVIDER ── */
-  .divider {
-    height: 1px;
-    background: var(--border);
-    margin: 28px 0;
-  }
-
-  /* ── SUBHEADING ── */
-  .subheading {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 14px;
-    margin-top: 28px;
-  }
-  .subheading:first-of-type { margin-top: 0; }
-  
 </style>
 </head>
 <body>
@@ -1189,87 +1188,89 @@
       <p>Yes — with the right local anchors. The OPAL model requires: (1) a founding nonprofit with credible mission, (2) corporate and philanthropic anchor partners willing to provide initial capital and board leadership, (3) a CDFI certification or partnership with an existing CDFI, and (4) a pipeline of investable projects. The organizational structure itself is replicable in any state. The harder work is building the local relationships and project pipeline that make investors confident enough to commit.</p>
     </div>
   </section>
-<!-- ══════════════════════════════════════════════════════════ BIO -->
-<section id="bio" class="tab-panel">
-  <p class="section-eyebrow">About the Author</p>
-  <h1 class="section-title">Michael Shenk</h1>
-  <p class="section-intro">Graduate researcher, sustainable urban planner, and environmental justice practitioner focused on equitable and resilient community development finance.</p>
 
-  <div class="bio-card">
-    <div class="bio-header">
-      <div class="bio-avatar">MS</div>
-      <div class="bio-name-block">
-        <div class="bio-name">Michael Shenk</div>
-        <div class="bio-title">M.S. Candidate, Sustainable Urban Planning</div>
-        <div class="bio-institution">The George Washington University · School of Professional Studies</div>
+  <!-- ══════════════════════════════════════════════════════════ BIO -->
+  <section id="bio" class="tab-panel">
+    <p class="section-eyebrow">About the Author</p>
+    <h1 class="section-title">Michael Shenk</h1>
+    <p class="section-intro">Graduate researcher, sustainable urban planner, and environmental justice practitioner focused on equitable and resilient community development finance.</p>
+
+    <div class="bio-card">
+      <div class="bio-header">
+        <div class="bio-avatar">MS</div>
+        <div class="bio-name-block">
+          <div class="bio-name">Michael Shenk</div>
+          <div class="bio-title">M.S. Candidate, Sustainable Urban Planning</div>
+          <div class="bio-institution">The George Washington University · School of Professional Studies</div>
+        </div>
+      </div>
+      <div class="bio-body">
+        <p>Michael began his career in financial services before making a deliberate transition to urban planning and environmental justice during the COVID-19 pandemic. That shift was driven by a conviction that the tools of development finance — tax credits, opportunity funds, capital stacks — could and should work for the communities most often left behind by capital markets.</p>
+        <p>For the past year and a half, Michael has worked at the University of Maryland under Dr. Sacoby Wilson in environmental justice, examining the intersection of place, health, and investment. His capstone research on Opportunity Zones 2.0 draws on that work alongside deep engagement with development finance practitioners, community planners, and OZ investors across the country.</p>
+        <p>He is the father of three daughters, and cites them as the reason he has dedicated his career to working on the long-term challenges of climate change, equitable development, and sustainable communities.</p>
+
+        <div class="bio-grid">
+          <div class="bio-stat">
+            <div class="bio-stat-label">Program</div>
+            <div class="bio-stat-value">M.S. Sustainable Urban Planning · GWU</div>
+          </div>
+          <div class="bio-stat">
+            <div class="bio-stat-label">Research Focus</div>
+            <div class="bio-stat-value">Development Finance · Environmental Justice · OZ Policy</div>
+          </div>
+          <div class="bio-stat">
+            <div class="bio-stat-label">Previous Role</div>
+            <div class="bio-stat-value">Environmental Justice Research · University of Maryland (Dr. Sacoby Wilson)</div>
+          </div>
+          <div class="bio-stat">
+            <div class="bio-stat-label">Background</div>
+            <div class="bio-stat-value">Financial Services · Career transition during COVID-19 pandemic</div>
+          </div>
+        </div>
+
+        <div class="bio-contact-row">
+          <a href="mailto:your@email.com" class="bio-contact-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            Email Michael
+          </a>
+          <a href="https://linkedin.com/in/yourprofile" class="bio-contact-pill" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://gwu.edu" class="bio-contact-pill" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            GWU Planning
+          </a>
+        </div>
       </div>
     </div>
-    <div class="bio-body">
-      <p>Michael began his career in financial services before making a deliberate transition to urban planning and environmental justice during the COVID-19 pandemic. That shift was driven by a conviction that the tools of development finance — tax credits, opportunity funds, capital stacks — could and should work for the communities most often left behind by capital markets.</p>
-      <p>For the past year and a half, Michael has worked at the University of Maryland under Dr. Sacoby Wilson in environmental justice, examining the intersection of place, health, and investment. His capstone research on Opportunity Zones 2.0 draws on that work alongside deep engagement with development finance practitioners, community planners, and OZ investors across the country.</p>
-      <p>He is the father of three daughters, and cites them as the reason he has dedicated his career to working on the long-term challenges of climate change, equitable development, and sustainable communities.</p>
 
-      <div class="bio-grid">
-        <div class="bio-stat">
-          <div class="bio-stat-label">Program</div>
-          <div class="bio-stat-value">M.S. Sustainable Urban Planning · GWU</div>
-        </div>
-        <div class="bio-stat">
-          <div class="bio-stat-label">Research Focus</div>
-          <div class="bio-stat-value">Development Finance · Environmental Justice · OZ Policy</div>
-        </div>
-        <div class="bio-stat">
-          <div class="bio-stat-label">Previous Role</div>
-          <div class="bio-stat-value">Environmental Justice Research · University of Maryland (Dr. Sacoby Wilson)</div>
-        </div>
-        <div class="bio-stat">
-          <div class="bio-stat-label">Background</div>
-          <div class="bio-stat-value">Financial Services · Career transition during COVID-19 pandemic</div>
-        </div>
-      </div>
+    <h2 class="subheading">About This Research</h2>
 
-      <div class="bio-contact-row">
-        <a href="mailto:your@email.com" class="bio-contact-pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-          Email Michael
-        </a>
-        <a href="https://linkedin.com/in/yourprofile" class="bio-contact-pill" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn
-        </a>
-        <a href="https://gwu.edu" class="bio-contact-pill" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          GWU Planning
-        </a>
-      </div>
+    <div class="research-card">
+      <div class="research-title">Unpacking Opportunity Zones 2.0 for Planners</div>
+      <div class="research-meta">Capstone Paper · GWU Sustainable Urban Planning Program · August 2025 · Updated April 2026</div>
+      <div class="research-desc">This paper investigates the changes to Opportunity Zones under the One Big Beautiful Bill Act and proposes near-term actions planners can take to make census tracts investment-ready in a sustainable and equitable way. Drawing on gray literature, practitioner interviews, and case studies from Birmingham AL, Erie PA, Dolton IL, and Buckhannon WV, the paper develops a planning matrix and model legislation proposals aimed at ensuring OZ 2.0 investment serves existing residents.</div>
     </div>
-  </div>
 
-  <h2 class="subheading">About This Research</h2>
+    <div class="research-card teal">
+      <div class="research-title">Research Focus: Equitable Development Finance</div>
+      <div class="research-meta">University of Maryland · Environmental Justice Lab · Dr. Sacoby Wilson</div>
+      <div class="research-desc">Michael's environmental justice research examines how place-based conditions — including historical disinvestment, environmental burden, and limited capital access — create compounding disadvantages for low-income communities. This work directly informs his analysis of Opportunity Zones: designation alone does not address the structural barriers that prevented investment in the first place.</div>
+    </div>
 
-  <div class="research-card">
-    <div class="research-title">Unpacking Opportunity Zones 2.0 for Planners</div>
-    <div class="research-meta">Capstone Paper · GWU Sustainable Urban Planning Program · August 2025 · Updated April 2026</div>
-    <div class="research-desc">This paper investigates the changes to Opportunity Zones under the One Big Beautiful Bill Act and proposes near-term actions planners can take to make census tracts investment-ready in a way that is sustainable and equitable. Drawing on gray literature, practitioner interviews, and case studies from Birmingham AL, Erie PA, Dolton IL, and Buckhannon WV, the paper develops a planning matrix and model legislation proposals aimed at ensuring OZ 2.0 investment serves existing residents.</div>
-  </div>
+    <div class="research-card gold">
+      <div class="research-title">Acknowledgements</div>
+      <div class="research-meta">GWU Faculty · Research Committee</div>
+      <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground — particularly Alex Flachsbart and the Opportunity Alabama team — provided the most important insights in this paper.</div>
+    </div>
 
-  <div class="research-card teal">
-    <div class="research-title">Research Focus: Equitable Development Finance</div>
-    <div class="research-meta">University of Maryland · Environmental Justice Lab · Dr. Sacoby Wilson</div>
-    <div class="research-desc">Michael's environmental justice research examines how place-based conditions — including historical disinvestment, environmental burden, and limited capital access — create compounding disadvantages for low-income communities. This work directly informs his analysis of Opportunity Zones: designation alone does not address the structural barriers that prevented investment in the first place.</div>
-  </div>
+    <div class="callout gold" style="margin-top: 28px;">
+      <div class="callout-label">A note on this reference site</div>
+      <p>This site was built as a companion resource for the National Planning Conference presentation on April 25, 2026. All content reflects research completed in August 2025 with updates through April 2026 to reflect final OBBBA guidance and corrections to the original paper — most notably the status of the Historic Tax Credit, which was not eliminated by OBBBA as initially feared during the legislative debate.</p>
+    </div>
+  </section>
 
-  <div class="research-card gold">
-    <div class="research-title">Acknowledgements</div>
-    <div class="research-meta">GWU Faculty · Research Committee</div>
-    <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground — particularly Alex Flachsbart and the Opportunity Alabama team — provided the most important insights in this paper.</div>
-  </div>
-
-  <div class="callout gold" style="margin-top: 28px;">
-    <div class="callout-label">A note on this reference site</div>
-    <p>This site was built as a companion resource for the National Planning Conference presentation on April 25, 2026. All content reflects research completed in August 2025 with updates through April 2026 to reflect final OBBBA guidance and corrections to the original paper — most notably the status of the Historic Tax Credit, which was not eliminated by OBBBA as initially feared during the legislative debate.</p>
-  </div>
-</section>
 </main>
 
 <footer class="site-footer">
