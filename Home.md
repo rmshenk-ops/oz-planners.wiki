@@ -495,6 +495,159 @@
     margin-top: 28px;
   }
   .subheading:first-of-type { margin-top: 0; }
+/* ── BIO SECTION ── */
+.bio-card {
+  background: var(--white);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.bio-header {
+  background: var(--navy);
+  padding: 28px 28px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+.bio-avatar {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--white);
+  border: 3px solid var(--gold);
+}
+.bio-name-block { flex: 1; }
+.bio-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 5px;
+}
+.bio-title {
+  font-size: 0.85rem;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 3px;
+}
+.bio-institution {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+.bio-body {
+  padding: 24px 28px;
+}
+.bio-body p {
+  font-size: 0.93rem;
+  color: var(--slate);
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+.bio-body p:last-child { margin-bottom: 0; }
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+@media (max-width: 520px) {
+  .bio-grid { grid-template-columns: 1fr; }
+  .bio-header { flex-direction: column; align-items: center; text-align: center; }
+}
+.bio-stat {
+  background: var(--silver);
+  border-radius: 8px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--teal);
+}
+.bio-stat-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.bio-stat-value {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.4;
+}
+.bio-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
+}
+.bio-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--navy);
+  background: var(--silver);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 6px 14px;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+.bio-contact-pill:hover {
+  background: #E6F5F2;
+  border-color: var(--teal);
+  color: var(--teal);
+}
+.bio-contact-pill svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.research-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 12px;
+  border-left: 4px solid var(--navy);
+}
+.research-card.teal { border-left-color: var(--teal); }
+.research-card.gold { border-left-color: var(--gold); }
+.research-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+.research-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.research-desc {
+  font-size: 0.88rem;
+  color: var(--slate);
+  line-height: 1.65;
+}
 </style>
 </head>
 <body>
@@ -516,6 +669,7 @@
     <button class="tab-btn" onclick="showTab('actions', this)">Action Steps</button>
     <button class="tab-btn" onclick="showTab('status', this)">Tool Status</button>
     <button class="tab-btn" onclick="showTab('opal', this)">OPAL Model</button>
+    <button class="tab-btn" onclick="showTab('bio', this)">About</button>
   </div>
 </nav>
 
@@ -1033,7 +1187,87 @@
       <p>Yes — with the right local anchors. The OPAL model requires: (1) a founding nonprofit with credible mission, (2) corporate and philanthropic anchor partners willing to provide initial capital and board leadership, (3) a CDFI certification or partnership with an existing CDFI, and (4) a pipeline of investable projects. The organizational structure itself is replicable in any state. The harder work is building the local relationships and project pipeline that make investors confident enough to commit.</p>
     </div>
   </section>
+<!-- ══════════════════════════════════════════════════════════ BIO -->
+<section id="bio" class="tab-panel">
+  <p class="section-eyebrow">About the Author</p>
+  <h1 class="section-title">Michael Shenk</h1>
+  <p class="section-intro">Graduate researcher, sustainable urban planner, and environmental justice practitioner focused on equitable and resilient community development finance.</p>
 
+  <div class="bio-card">
+    <div class="bio-header">
+      <div class="bio-avatar">MS</div>
+      <div class="bio-name-block">
+        <div class="bio-name">Michael Shenk</div>
+        <div class="bio-title">M.S. Candidate, Sustainable Urban Planning</div>
+        <div class="bio-institution">The George Washington University · School of Professional Studies</div>
+      </div>
+    </div>
+    <div class="bio-body">
+      <p>Michael began his career in financial services before making a deliberate transition to urban planning and environmental justice during the COVID-19 pandemic. That shift was driven by a conviction that the tools of development finance — tax credits, opportunity funds, capital stacks — could and should work for the communities most often left behind by capital markets.</p>
+      <p>For the past year and a half, Michael has worked at the University of Maryland under Dr. Sacoby Wilson in environmental justice, examining the intersection of place, health, and investment. His capstone research on Opportunity Zones 2.0 draws on that work alongside deep engagement with development finance practitioners, community planners, and OZ investors across the country.</p>
+      <p>He is the father of three daughters, and cites them as the reason he has dedicated his career to working on the long-term challenges of climate change, equitable development, and sustainable communities.</p>
+
+      <div class="bio-grid">
+        <div class="bio-stat">
+          <div class="bio-stat-label">Program</div>
+          <div class="bio-stat-value">M.S. Sustainable Urban Planning · GWU</div>
+        </div>
+        <div class="bio-stat">
+          <div class="bio-stat-label">Research Focus</div>
+          <div class="bio-stat-value">Development Finance · Environmental Justice · OZ Policy</div>
+        </div>
+        <div class="bio-stat">
+          <div class="bio-stat-label">Previous Role</div>
+          <div class="bio-stat-value">Environmental Justice Research · University of Maryland (Dr. Sacoby Wilson)</div>
+        </div>
+        <div class="bio-stat">
+          <div class="bio-stat-label">Background</div>
+          <div class="bio-stat-value">Financial Services · Career transition during COVID-19 pandemic</div>
+        </div>
+      </div>
+
+      <div class="bio-contact-row">
+        <a href="mailto:your@email.com" class="bio-contact-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+          Email Michael
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" class="bio-contact-pill" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://gwu.edu" class="bio-contact-pill" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          GWU Planning
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="subheading">About This Research</h2>
+
+  <div class="research-card">
+    <div class="research-title">Unpacking Opportunity Zones 2.0 for Planners</div>
+    <div class="research-meta">Capstone Paper · GWU Sustainable Urban Planning Program · August 2025 · Updated April 2026</div>
+    <div class="research-desc">This paper investigates the changes to Opportunity Zones under the One Big Beautiful Bill Act and proposes near-term actions planners can take to make census tracts investment-ready in a way that is sustainable and equitable. Drawing on gray literature, practitioner interviews, and case studies from Birmingham AL, Erie PA, Dolton IL, and Buckhannon WV, the paper develops a planning matrix and model legislation proposals aimed at ensuring OZ 2.0 investment serves existing residents.</div>
+  </div>
+
+  <div class="research-card teal">
+    <div class="research-title">Research Focus: Equitable Development Finance</div>
+    <div class="research-meta">University of Maryland · Environmental Justice Lab · Dr. Sacoby Wilson</div>
+    <div class="research-desc">Michael's environmental justice research examines how place-based conditions — including historical disinvestment, environmental burden, and limited capital access — create compounding disadvantages for low-income communities. This work directly informs his analysis of Opportunity Zones: designation alone does not address the structural barriers that prevented investment in the first place.</div>
+  </div>
+
+  <div class="research-card gold">
+    <div class="research-title">Acknowledgements</div>
+    <div class="research-meta">GWU Faculty · Research Committee</div>
+    <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground — particularly Alex Flachsbart and the Opportunity Alabama team — provided the most important insights in this paper.</div>
+  </div>
+
+  <div class="callout gold" style="margin-top: 28px;">
+    <div class="callout-label">A note on this reference site</div>
+    <p>This site was built as a companion resource for the National Planning Conference presentation on April 25, 2026. All content reflects research completed in August 2025 with updates through April 2026 to reflect final OBBBA guidance and corrections to the original paper — most notably the status of the Historic Tax Credit, which was not eliminated by OBBBA as initially feared during the legislative debate.</p>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
