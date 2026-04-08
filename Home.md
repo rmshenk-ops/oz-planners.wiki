@@ -933,13 +933,15 @@
           <div class="step-tools">
             <a href="https://www.hud.gov/opportunity-zones" class="actions-tool-pill" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-              <span class="tool-pill">HUD OZ Mapping Tool</span>
+              HUD OZ Mapping Tool
+            </a>
             <a href="https://www.census.gov/programs-surveys/acs/data.html" class="actions-tool-pill" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-              <span class="tool-pill">Census Bureau ACS Data</span>
+              Census Bureau ACS Data
+            </a>
             <a href="https://www.novoco.com/resource-centers/opportunity-zones-resource-center/novogradac-opportunity-zones-20-mapping-tool?gad_source=1&gad_campaignid=21225536154&gbraid=0AAAAAD1PQmb8j8zcK3qBtMxl9j39gXj8F&gclid=CjwKCAjw1tLOBhAMEiwAiPkRHgN81OiyHVQIe72f8H3ThZ0HfgG-poKMqT2-IAPJDQDa9wIEQixahxoCzIAQAvD_BwE" class="actions-tool-pill" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-              <span class="tool-pill">Novogradac OZ Map</span>
+              Novogradac OZ Map
           </div>
         </div>
       </li>
