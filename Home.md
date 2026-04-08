@@ -467,35 +467,6 @@
     font-size: 0.75rem;
   }
 
-  /* ── FOOTER ── */
-  .site-footer {
-    background: var(--navy);
-    color: var(--muted);
-    text-align: center;
-    padding: 24px 20px;
-    font-size: 0.8rem;
-    line-height: 1.7;
-  }
-  .site-footer a { color: var(--gold); text-decoration: none; }
-
-  /* ── DIVIDER ── */
-  .divider {
-    height: 1px;
-    background: var(--border);
-    margin: 28px 0;
-  }
-
-  /* ── SUBHEADING ── */
-  .subheading {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 14px;
-    margin-top: 28px;
-  }
-  .subheading:first-of-type { margin-top: 0; }
-  
   /* ── BIO SECTION ── */
   .bio-card {
     background: var(--white);
@@ -649,6 +620,36 @@
     color: var(--slate);
     line-height: 1.65;
   }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    background: var(--navy);
+    color: var(--muted);
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+  .site-footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 28px 0;
+  }
+
+  /* ── SUBHEADING ── */
+  .subheading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 14px;
+    margin-top: 28px;
+  }
+  .subheading:first-of-type { margin-top: 0; }
+  
 </style>
 </head>
 <body>
