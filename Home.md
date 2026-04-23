@@ -1213,28 +1213,9 @@
         </div>
       </div>
       <div class="bio-body">
-        <p>Michael began his career in financial services before making a deliberate transition to urban planning and environmental justice during the COVID-19 pandemic. That shift was driven by a conviction that the tools of development finance — tax credits, opportunity funds, capital stacks — could and should work for the communities most often left behind by capital markets.</p>
-        <p>For the past year and a half, Michael has worked at the University of Maryland under Dr. Sacoby Wilson in environmental justice, examining the intersection of place, health, and investment. His capstone research on Opportunity Zones 2.0 draws on that work alongside deep engagement with development finance practitioners, community planners, and OZ investors across the country.</p>
+        <p>Michael is a planning consultant in York, Pennsylvania. His current work is informed by a background in environmental justice, having previously served as a Community Engagement Specialist for the E.J. Lab in the School of Public Health at the University of Maryland, and as an EJ Scholar with C.E.E.J.H. Michael is currently building on his data analytics skills by learning Python to further integrate advanced modeling with his GIS planning tools.</p>
+        <p>Bringing a unique interdisciplinary perspective to the field, Michael spent a decade as a financial advisor representative before transitioning into urban planning. This financial expertise, combined with his Master of Professional Studies in Sustainable Urban Planning from George Washington University, allows him to navigate the complex intersection of capital investment and community-driven outcomes. He is dedicated to advancing equitable development and sustainable growth while providing practitioners with the tools to navigate evolving policy landscapes, such as the Opportunity Zones 2.0 framework.</p>
         <p>He is the father of three daughters, and cites them as the reason he has dedicated his career to working on the long-term challenges of climate change, equitable development, and sustainable communities.</p>
-
-        <div class="bio-grid">
-          <div class="bio-stat">
-            <div class="bio-stat-label">Program</div>
-            <div class="bio-stat-value">M.S. Sustainable Urban Planning · GWU</div>
-          </div>
-          <div class="bio-stat">
-            <div class="bio-stat-label">Research Focus</div>
-            <div class="bio-stat-value">Development Finance · Environmental Justice · OZ Policy</div>
-          </div>
-          <div class="bio-stat">
-            <div class="bio-stat-label">Previous Role</div>
-            <div class="bio-stat-value">Environmental Justice Research · University of Maryland (Dr. Sacoby Wilson)</div>
-          </div>
-          <div class="bio-stat">
-            <div class="bio-stat-label">Background</div>
-            <div class="bio-stat-value">Financial Services · Career transition during COVID-19 pandemic</div>
-          </div>
-        </div>
 
         <div class="bio-contact-row">
           <a href="mailto:rmshenk@gmail.com" class="bio-contact-pill">
@@ -1261,16 +1242,10 @@
       <div class="research-desc">This paper investigates the changes to Opportunity Zones under the One Big Beautiful Bill Act and proposes near-term actions planners can take to make census tracts investment-ready in a sustainable and equitable way. Drawing on gray literature, practitioner interviews, and case studies from Birmingham AL, Erie PA, Dolton IL, and Buckhannon WV, the paper develops a planning matrix and model legislation proposals aimed at ensuring OZ 2.0 investment serves existing residents.</div>
     </div>
 
-    <div class="research-card teal">
-      <div class="research-title">Research Focus: Equitable Development Finance</div>
-      <div class="research-meta">University of Maryland · Environmental Justice Lab · Dr. Sacoby Wilson</div>
-      <div class="research-desc">Michael's environmental justice research examines how place-based conditions — including historical disinvestment, environmental burden, and limited capital access — create compounding disadvantages for low-income communities. This work directly informs his analysis of Opportunity Zones: designation alone does not address the structural barriers that prevented investment in the first place.</div>
-    </div>
-
     <div class="research-card gold">
       <div class="research-title">Acknowledgements</div>
-      <div class="research-meta">GWU Faculty · Research Committee</div>
-      <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground — particularly Alex Flachsbart and the Opportunity Alabama team — provided the most important insights in this paper.</div>
+      <div class="research-meta">GWU Faculty</div>
+      <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground, particularly Alex Flachsbart and the Opportunity Alabama team, provided the most important insights in this paper.</div>
     </div>
 
     <div class="callout gold" style="margin-top: 28px;">
