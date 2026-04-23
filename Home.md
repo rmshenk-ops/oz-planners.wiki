@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OZ 2.0 for Planners — Field Reference</title>
+<title>Unpacking OZ 2.0 for Sustainability and Equity | Field Reference</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&family=Source+Serif+4:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -1256,7 +1256,9 @@
 </main>
 
 <footer class="site-footer">
-  <p><strong style="color:#fff">Opportunity Zones 2.0 for Planners</strong></p>
+  <p><strong style="color:#fff">Unpacking Opportunity Zones 2.0 for Sustainability and Equity
+***
+</strong></p>
   <p>Michael Shenk · GWU Sustainable Urban Planning Program · August 2025 (updated April 2026)</p>
   <p style="margin-top:8px">National Planning Conference · April 25, 2026</p>
   <p style="margin-top:12px; font-size:0.75rem">This reference is provided for informational purposes. Consult legal and financial professionals before making investment or development finance decisions.</p>
