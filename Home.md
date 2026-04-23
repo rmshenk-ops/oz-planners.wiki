@@ -1208,7 +1208,7 @@
         <div class="bio-avatar">MS</div>
         <div class="bio-name-block">
           <div class="bio-name">Michael Shenk</div>
-          <div class="bio-title">M.S. Candidate, Sustainable Urban Planning</div>
+          <div class="bio-title">M.P.S., Sustainable Urban Planning</div>
           <div class="bio-institution">The George Washington University · School of Professional Studies</div>
         </div>
       </div>
@@ -1226,7 +1226,7 @@
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
             LinkedIn
           </a>
-          <a href="https://gwu.edu" class="bio-contact-pill" target="_blank" rel="noopener">
+          <a href="https://www.cps.gwu.edu/sup" class="bio-contact-pill" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             GWU Planning
           </a>
@@ -1245,7 +1245,7 @@
     <div class="research-card gold">
       <div class="research-title">Acknowledgements</div>
       <div class="research-meta">GWU Faculty</div>
-      <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground, particularly Alex Flachsbart and the Opportunity Alabama team, provided the most important insights in this paper.</div>
+      <div class="research-desc">This research was made possible with the guidance and support of John Thomas, Ph.D.; Sandra Whitehead, Ph.D.; Joseph Schilling, J.D.; Emily Suter, DrPH, MPH, MSP; and Virginia Shenk. The author also acknowledges the practitioners whose work on the ground, particularly Alex Flachsbart and the Opportunity Alabama team, provided important insights in this research.</div>
     </div>
 
     <div class="callout gold" style="margin-top: 28px;">
