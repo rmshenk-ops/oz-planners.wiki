@@ -1201,7 +1201,6 @@
   <section id="bio" class="tab-panel">
     <p class="section-eyebrow">About the Author</p>
     <h1 class="section-title">Michael Shenk</h1>
-    <p class="section-intro">Graduate researcher, sustainable urban planner, and environmental justice practitioner focused on equitable and resilient community development finance.</p>
 
     <div class="bio-card">
       <div class="bio-header">
